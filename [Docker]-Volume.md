@@ -1,8 +1,8 @@
-### Volume이란?
+## Volume이란?
 
 볼륨은 도커 컨테이너에서 생성되거나 사용된 데이터를 유지시키기 위해 선호되는 메커니즘
 
-### data 유지 방법
+## data 유지 방법
 
 1. **volume**
     
@@ -51,7 +51,7 @@
     host machine의 메모리에 저장
     
 
-### References
+## References
 
 * [Docker Document - Volumes](https://docs.docker.com/storage/volumes/)
 * [Docker Document - Bind mounts](https://docs.docker.com/storage/bind-mounts/)
