@@ -5,4 +5,4 @@
 * [Volume](https://github.com/woogieReal/MDGround3/wiki/%5BDocker%5D-Volume)
 
 ## ⭐️ 작업시 유의사항
-* [이슈를 기초로 작업 시작 방법](https://github.com/woogieReal/MDGround3/wiki/%EC%9D%B4%EC%8A%88%EB%A5%BC-%EA%B8%B0%EC%B4%88%EB%A1%9C-%EC%9E%91%EC%97%85-%EC%8B%9C%EC%9E%91-%EB%B0%A9%EB%B2%95)
+* [이슈를 참조하여 작업을 시작하는 방법](https://github.com/woogieReal/MDGround3/wiki/%EC%9D%B4%EC%8A%88%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EC%97%AC-%EC%9E%91%EC%97%85%EC%9D%84-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
