@@ -11,7 +11,8 @@
 <br>
 
 ## ⭐️ 작업시 참고 사항
-* [이슈를 참조하여 작업을 시작하는 방법](https://github.com/woogieReal/MDGround3/wiki/%EC%9D%B4%EC%8A%88%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EC%97%AC-%EC%9E%91%EC%97%85%EC%9D%84-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+* [이슈를 참조하여 작업을 시작하는 방법](https://github.com/woogieReal/MDGround3/wiki/%5B%EC%B0%B8%EA%B3%A0%5D-%EC%9D%B4%EC%8A%88%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EC%97%AC-%EC%9E%91%EC%97%85%EC%9D%84-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+* [프로젝트 디렉토리 구조](https://github.com/woogieReal/MDGround3/wiki/%5B%EC%B0%B8%EA%B3%A0%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 
 <br><br>
 
