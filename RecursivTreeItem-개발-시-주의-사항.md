@@ -26,9 +26,11 @@ pages/tree/index.tsx
 * 트리를 우클릭하여 실행하는 이벤트의 경우 RecursivTreeItem에서 정의하는 것이 자연스러우나, 하위 컴포넌트로의 props를 줄이기 위해, 
 DrawerSection의 **methodType**과 **methodTargetTree**의 **setter**를 props로 넘겨 컨텍스트에서 실행될 이벤트와 타겟트리를 지정하고 있다.
 
+<br>
+
 ### RecursivTreeItem의 memoization
 * RecursivTreeItem은 최대한 리렌더링을 피하기 위해 아래 처럼 memoization을 사용하고 있다.
-* 불가피하게 props를 내려야 하는 경우 **checkEqual** 메소드에 **반드시** 변화여부를 체크하여 렌더링 되도록 한다.
+* 불가피하게 props를 내려야 하는 경우 **checkEqual** 메소드에 항목을 추가하여 **반드시** 변화여부를 체크하여 렌더링 되도록 한다.
 * 그리고 props의 변화여부와 관게없이 리렌더링 되어야 하는겨우 해당 tree의 treeStatus를 **TreeStatusInfo.RE_RENDER**('reRender')으로 바꾼다.
 
 ``` javascript
