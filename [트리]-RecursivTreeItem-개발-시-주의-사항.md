@@ -31,7 +31,6 @@ DrawerSection의 **methodType**과 **methodTargetTree**의 **setter**를 props�
 ### RecursivTreeItem의 memoization
 * RecursivTreeItem은 최대한 리렌더링을 피하기 위해 아래 처럼 memoization을 사용하고 있다.
 * 불가피하게 props를 내려야 하는 경우 **checkEqual** 메소드에 항목을 추가하여 **반드시** 변화여부를 체크하여 렌더링 되도록 한다.
-* 그리고 props의 변화여부와 관게없이 리렌더링 되어야 하는겨우 해당 tree의 treeStatus를 **TreeStatusInfo.RE_RENDER**('reRender')으로 바꾼다.
 
 ``` javascript
 const RecursivTreeItem = ({ 
@@ -52,18 +51,13 @@ const RecursivTreeItem = ({
 
 const checkEqual = (prev: Readonly<Props>, next: Readonly<Props>): boolean => {
   const isEqual = (
-    next.treeItem.treeStatus !== TreeStatusInfo.RE_RENDER
-    && prev.treeItem === next.treeItem
+    prev.treeItem === next.treeItem
     && prev.sameDepthTreeNames === next.sameDepthTreeNames
     && prev.setTrees === next.setTrees
     && prev.setMethodType === next.setMethodType
     && prev.setMethodTargetTree === next.setMethodTargetTree
     && prev.setContextEvent === next.setContextEvent
   );
-  if (next.treeItem.treeStatus === TreeStatusInfo.RE_RENDER) {
-    // console.log(next.treeItem);
-    next.treeItem.treeStatus = TreeStatusInfo.DEFAULT;
-  }
   return isEqual;
 }
 
